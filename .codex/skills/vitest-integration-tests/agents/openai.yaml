@@ -1,0 +1,4 @@
+interface:
+  display_name: 'Vitest Integration Tests'
+  short_description: 'Write focused Vitest integration tests'
+  default_prompt: 'Use $vitest-integration-tests to add or update focused Vitest integration tests for this NestJS codebase.'

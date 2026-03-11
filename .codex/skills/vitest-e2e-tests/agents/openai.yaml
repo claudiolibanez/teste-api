@@ -1,0 +1,4 @@
+interface:
+  display_name: 'Vitest E2E Tests'
+  short_description: 'Write focused Vitest e2e tests'
+  default_prompt: 'Use $vitest-e2e-tests to add or update focused Vitest e2e tests for this NestJS codebase.'

@@ -1,0 +1,4 @@
+interface:
+  display_name: 'Vitest Unit Tests'
+  short_description: 'Write focused Vitest unit tests'
+  default_prompt: 'Use $vitest-unit-tests to add or update focused Vitest unit tests for this NestJS codebase.'

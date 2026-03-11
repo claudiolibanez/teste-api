@@ -1,0 +1,4 @@
+interface:
+  display_name: 'TDD'
+  short_description: 'Drive changes with red-green-refactor'
+  default_prompt: 'Use $tdd to implement this change through a disciplined red-green-refactor cycle in this NestJS codebase.'
